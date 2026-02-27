@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Student portfolio: projects, research, and contact." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#top">YN</a>
+    <nav class="links">
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Hi, I’m <span class="accent">Your Name</span>.</h1>
+        <p>
+          I’m a student interested in economics, physics, and quantitative research.
+          This is my portfolio for projects, writing, and competitions.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+        <div class="badges">
+          <span class="badge">IBDP</span>
+          <span class="badge">Economics</span>
+          <span class="badge">Physics</span>
+          <span class="badge">Math AA</span>
+        </div>
+      </div>
+
+      <div class="card stats">
+        <h2>Highlights</h2>
+        <ul>
+          <li><strong>Research:</strong> Private equity & profitability (literature synthesis)</li>
+          <li><strong>Physics:</strong> IA experiments & modeling</li>
+          <li><strong>Goal:</strong> Top economics programs</li>
+        </ul>
+        <p class="small">Tip: Replace these with your real highlights.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Short, measurable, and evidence-based.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Physics IA: Laser Experiment</h3>
+          <p>Built an experiment using a laser setup, measured outcomes, and analyzed uncertainty.</p>
+          <div class="tags">
+            <span>Optics</span><span>Data</span><span>Uncertainty</span>
+          </div>
+          <a class="cardlink" href="#" aria-label="Open Physics IA">Add link →</a>
+        </article>
+
+        <article class="card">
+          <h3>Economics Research: Private Equity</h3>
+          <p>Synthesized empirical studies to assess medium-term profitability after acquisitions.</p>
+          <div class="tags">
+            <span>ROA</span><span>Meta-evidence</span><span>Empirics</span>
+          </div>
+          <a class="cardlink" href="#" aria-label="Open Econ paper">Add link →</a>
+        </article>
+
+        <article class="card">
+          <h3>Math Modeling</h3>
+          <p>Models and graphs built from real data (Desmos / spreadsheets / Python).</p>
+          <div class="tags">
+            <span>Modeling</span><span>Functions</span><span>Stats</span>
+          </div>
+          <a class="cardlink" href="#" aria-label="Open Modeling">Add link →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section">
+      <div class="section-head">
+        <h2>Research</h2>
+        <p>Write-ups, summaries, and links to PDFs.</p>
+      </div>
+
+      <div class="card">
+        <h3>Featured: Private Equity & Medium-term Profitability</h3>
+        <p>
+          Question: <em>To what extent do private equity acquisitions affect the medium-term profitability of target firms?</em>
+        </p>
+        <ul>
+          <li>Evidence map across ~20 empirical studies</li>
+          <li>Mechanisms: productivity, governance, tax efficiency, restructuring</li>
+          <li>Outcomes: ROA, operating margins</li>
+        </ul>
+        <p class="small">
+          Add your PDF: upload it to the repo and link it like <code>assets/paper.pdf</code>.
+        </p>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Bio</h3>
+          <p>
+            Write 4–6 lines about who you are, what you’re interested in, and what you’re building.
+            Keep it specific: topics, tools, outcomes.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Skills</h3>
+          <ul class="bullets">
+            <li>Data analysis (spreadsheets / basic stats)</li>
+            <li>Writing (research summaries, essays)</li>
+            <li>Physics labs (methods + evaluation)</li>
+            <li>Math modeling (functions, graphs)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>Put your email and socials here.</p>
+      </div>
+
+      <div class="card">
+        <p><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></p>
+        <p><strong>GitHub:</strong> <a href="https://github.com/yourusername" target="_blank" rel="noreferrer">github.com/yourusername</a></p>
+        <p><strong>LinkedIn:</strong> <a href="#" target="_blank" rel="noreferrer">Add your link</a></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Your Name. Built with HTML/CSS.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
